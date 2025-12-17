@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+          crossorigin="anonymous">
+</head>
+<body>
+    <div class="card">
+        <h1 class="card_title">Weather App</h1>
+        <p class="card_date">Today, <span id="date"></span></p>
+        
+        <div class="card_search">
+            <input type="text" class="card_input" placeholder="Enter city name...">
+            <button id="searchBtn" class="card_btn" title="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+        
+        <div class="card_weather">
+            <h2 class="card_title card_title--city" id="city">-</h2>
+            <div class="card_block">
+                <img class="card_weather-icon" src="" alt="Weather icon">
+                <h3 class="card_title card_title--temp" id="temperature">-°C</h3>
+            </div>
+            <div class="card_details">
+                <div class="card_detail" id="humidity">Humidity: -%</div>
+                <div class="card_detail" id="wind">Wind: - m/s</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
